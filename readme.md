@@ -13,6 +13,9 @@ usando Random Forest entrenado con el dataset clasico de 150 muestras.
 ## Video de presentacion
 (https://youtu.be/KRwSRq7A65Y)
 
+## Enlace en stramlit
+(https://2a9t2dpmndwfnjicz9vw9b.streamlit.app/)
+
 ## Workflow
 1. Comprension de datos
 2. Preprocesamiento con StandardScaler
